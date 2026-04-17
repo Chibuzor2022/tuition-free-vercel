@@ -74,7 +74,7 @@ const Home = () => {
   const [scholarships, setScholarships] = useState([]);
   const [filteredScholarships, setFilteredScholarships] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
-  const scholarshipsPerPage = 6;
+  const scholarshipsPerPage = 12;
 
   useEffect(() => {
     client
