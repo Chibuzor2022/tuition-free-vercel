@@ -36,7 +36,7 @@ const Pagination = ({ page, totalPages, onPageChange }) => {
             className={`px-5 py-2 rounded-md border ${
               page === totalPages
                 ? "bg-gray-200 text-gray-500 cursor-not-allowed"
-                : "border-gray-300 hover:bg-blue-500 hover:text-white"
+                : "border-gray-300 hover:bg-indigo-700 hover:text-white"
             }`}
           >
             Next →
