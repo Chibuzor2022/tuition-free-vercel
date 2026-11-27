@@ -54,21 +54,7 @@ const Home = () => {
   onPageChange={setCurrentPage}
 />
 
-      {/* <div className="flex justify-center mt-6 gap-3 mb-5">
-        {Array.from({ length: Math.ceil(filteredScholarships.length / scholarshipsPerPage) }).map(
-          (_, idx) => (
-            <button
-              key={idx}
-              onClick={() => setCurrentPage(idx + 1)}
-              className={`px-4 py-2 rounded ${
-                currentPage === idx + 1 ? "bg-yellow-300 text-black" : "bg-gray-200 text-black"
-              }`}
-            >
-              {idx + 1}
-            </button>
-          )
-        )}
-      </div> */}
+     
     </>
   );
 };
